@@ -1,0 +1,23 @@
+
+AVALIACAO DE PRODUTO
+
+Produto: Smartphone Modelo X
+
+Preco: R$ 1.499,00
+
+Caracteristicas:
+- Tela de 6,5 polegadas.
+- Memoria RAM de 8 GB.
+- Armazenamento interno de 128 GB.
+- Bateria de 5.000 mAh.
+- Camera principal de 50 MP.
+
+Avaliacao dos clientes:
+- Bom desempenho para atividades do dia a dia.
+- Boa duracao da bateria.
+- Qualidade satisfatoria da camera.
+- Alguns clientes relatam dificuldades em jogos muito pesados.
+
+IMPORTANTE:
+As informacoes acima sao os dados oficiais do produto.
+Nao invente caracteristicas, precos ou garantias que nao estejam descritos neste documento.

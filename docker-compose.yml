@@ -1,0 +1,26 @@
+
+services:
+  ollama:
+    image: ollama/ollama
+    container_name: ollama
+    volumes:
+      - ollama-modelos:/root/.ollama
+    ports:
+      - "11434:11434"
+    restart: unless-stopped
+
+  app:
+    build: ./app
+    container_name: app-llm
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app/docs:/app/docs:ro
+    depends_on:
+      - ollama
+    environment:
+      - OLLAMA_HOST=http://ollama:11434
+
+volumes:
+  ollama-modelos:
+    external: true
